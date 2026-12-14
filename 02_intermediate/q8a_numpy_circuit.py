@@ -17,24 +17,18 @@ B = np.array([[9, 8, 7],
 
 print("Matrix A:")
 print(A)
-print("
-Matrix B:")
+print("\nMatrix B:")
 print(B)
-print("
-A + B:")
+print("\nA + B:")
 print(A + B)
-print("
-A * B (element-wise):")
+print("\nA * B (element-wise):")
 print(A * B)
-print("
-A dot B (matrix multiply):")
+print("\nA dot B (matrix multiply):")
 print(np.dot(A, B))
-print("
-Transpose of A:")
+print("\nTranspose of A:")
 print(A.T)
 
-print("
-=== Circuit Solver (Ohm's Law) ===")
+print("\n=== Circuit Solver (Ohm's Law) ===")
 # Two loop circuit:
 # Loop 1: R1*I1 + R2*(I1-I2) = V1
 # Loop 2: R2*(I2-I1) + R3*I2 = V2

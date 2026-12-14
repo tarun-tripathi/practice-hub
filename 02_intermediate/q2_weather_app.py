@@ -18,8 +18,7 @@ def get_weather(city):
 
     if response.status_code == 200:
         data = response.json()
-        print(f"
-City: {data['name']}, {data['sys']['country']}")
+        print(f"\nCity: {data['name']}, {data['sys']['country']}")
         print(f"Temperature: {data['main']['temp']} C")
         print(f"Feels Like: {data['main']['feels_like']} C")
         print(f"Humidity: {data['main']['humidity']}%")

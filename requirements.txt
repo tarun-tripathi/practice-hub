@@ -1,0 +1,16 @@
+# Core (levels 1 and 2, and most of level 3)
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+requests
+beautifulsoup4
+flask
+
+# Optional: only needed for the specific level 3 scripts that use them
+# spacy                  (q3 resume parser)
+# opencv-python, face_recognition   (q4 face attendance)
+# langchain, chromadb, sentence-transformers   (q5 RAG chatbot, q9 semantic search)
+# tensorflow, yfinance   (q6 LSTM, q7 CNN)
+# dash, plotly           (q8 data pipeline)
