@@ -37,8 +37,7 @@ for url, filename in FILES:
     download_file(url, f"single_{filename}")
 print(f"Time taken: {time.time() - start:.2f}s")
 
-print("
-=== Multi-threaded Download ===")
+print("\n=== Multi-threaded Download ===")
 start = time.time()
 with ThreadPoolExecutor(max_workers=5) as executor:
     futures = {
@@ -49,5 +48,4 @@ with ThreadPoolExecutor(max_workers=5) as executor:
         future.result()
 print(f"Time taken: {time.time() - start:.2f}s")
 
-print("
-All files saved in downloads/ folder")
+print("\nAll files saved in downloads/ folder")

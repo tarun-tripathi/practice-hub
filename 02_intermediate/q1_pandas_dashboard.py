@@ -13,19 +13,16 @@ print("=== Dataset Info ===")
 print(df.head())
 print(f"Shape: {df.shape}")
 
-print("
-=== Top 5 Students by Math Score ===")
+print("\n=== Top 5 Students by Math Score ===")
 top5 = df.nlargest(5, "math score")[["math score", "reading score", "writing score"]]
 print(top5)
 
-print("
-=== Failing Students (Math < 40) ===")
+print("\n=== Failing Students (Math < 40) ===")
 failing = df[df["math score"] < 40]
 print(f"Total failing: {len(failing)}")
 print(failing[["math score", "reading score", "writing score"]])
 
-print("
-=== Average Per Subject ===")
+print("\n=== Average Per Subject ===")
 avg = df[["math score", "reading score", "writing score"]].mean()
 print(avg)
 
@@ -36,5 +33,4 @@ plt.ylabel("Score")
 plt.xticks(rotation=0)
 plt.tight_layout()
 plt.savefig("avg_scores.png")
-print("
-Chart saved as avg_scores.png")
+print("\nChart saved as avg_scores.png")

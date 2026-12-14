@@ -48,7 +48,6 @@ def scrape_jobs(keyword="python"):
         writer.writeheader()
         writer.writerows(jobs)
 
-    print(f"
-Saved {len(jobs)} jobs to jobs.csv")
+    print(f"\nSaved {len(jobs)} jobs to jobs.csv")
 
 scrape_jobs("python developer")

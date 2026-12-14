@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# files the scripts generate
+*.log
+01_basics/contacts.json
+01_basics/todos.json
+01_basics/students_sorted.csv
+02_intermediate/jobs.csv
+02_intermediate/cleaned_data.csv
+02_intermediate/downloads/

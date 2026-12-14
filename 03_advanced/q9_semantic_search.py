@@ -44,11 +44,9 @@ def index_documents(docs_text):
 
 def search(db, query, k=3):
     results = db.similarity_search(query, k=k)
-    print(f"
-Results for: {query}")
+    print(f"\nResults for: {query}")
     for i, doc in enumerate(results):
-        print(f"
-{i+1}. {doc.metadata.get('name', 'Unknown')}")
+        print(f"\n{i+1}. {doc.metadata.get('name', 'Unknown')}")
         print(f"   {doc.page_content[:200]}...")
 
 # Note: Set up Google Drive API credentials first

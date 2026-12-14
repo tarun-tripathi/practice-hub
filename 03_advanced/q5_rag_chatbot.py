@@ -43,8 +43,7 @@ def chat(qa_chain):
         if query.lower() == "quit":
             break
         answer = qa_chain.run(query)
-        print(f"Bot: {answer}
-")
+        print(f"Bot: {answer}\n")
 
 db = load_and_index(PDF_PATH)
 qa_chain = create_qa_chain(db)

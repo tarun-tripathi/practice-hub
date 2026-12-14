@@ -18,11 +18,8 @@ df = pd.DataFrame(data)
 
 print("=== Original Messy Data ===")
 print(df)
-print(f"
-Null values:
-{df.isnull().sum()}")
-print(f"
-Duplicates: {df.duplicated().sum()}")
+print(f"\nNull values:\n{df.isnull().sum()}")
+print(f"\nDuplicates: {df.duplicated().sum()}")
 
 # Step 1: Strip whitespace from strings
 df["name"] = df["name"].str.strip()
@@ -32,9 +29,9 @@ df["branch"] = df["branch"].str.strip().str.upper()
 df["age"] = pd.to_numeric(df["age"], errors="coerce")
 
 # Step 3: Fill nulls
-df["name"].fillna("Unknown", inplace=True)
-df["marks"].fillna(df["marks"].mean(), inplace=True)
-df["age"].fillna(df["age"].median(), inplace=True)
+df["name"] = df["name"].fillna("Unknown")
+df["marks"] = df["marks"].fillna(df["marks"].mean())
+df["age"] = df["age"].fillna(df["age"].median())
 
 # Step 4: Remove duplicates
 df.drop_duplicates(inplace=True)
@@ -43,14 +40,10 @@ df.drop_duplicates(inplace=True)
 df["age"] = df["age"].astype(int)
 df["marks"] = df["marks"].round(2)
 
-print("
-=== Cleaned Data ===")
+print("\n=== Cleaned Data ===")
 print(df)
-print(f"
-Null values after cleaning:
-{df.isnull().sum()}")
+print(f"\nNull values after cleaning:\n{df.isnull().sum()}")
 print(f"Duplicates after cleaning: {df.duplicated().sum()}")
 
 df.to_csv("cleaned_data.csv", index=False)
-print("
-Saved cleaned data to cleaned_data.csv")
+print("\nSaved cleaned data to cleaned_data.csv")

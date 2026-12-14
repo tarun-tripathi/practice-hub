@@ -34,8 +34,7 @@ def add_student(name, roll, branch, marks):
 def get_all_students():
     cursor.execute("SELECT * FROM students")
     students = cursor.fetchall()
-    print("
-All Students:")
+    print("\nAll Students:")
     for s in students:
         print(s)
 
